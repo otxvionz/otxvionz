@@ -4,7 +4,7 @@
   <a href="https://github.com/otxvionz?tab=repositories"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a>
   <a href="#projetos"><img alt="Projetos" src="https://img.shields.io/badge/Projetos-2563EB?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a>
   <a href="#desafio"><img alt="Desafio" src="https://img.shields.io/badge/Desafio-7844BD?style=for-the-badge&amp;logo=python&amp;logoColor=white"/></a>
-  <img alt="São Paulo, Brasil" src="https://img.shields.io/badge/S%C3%A3o%20Paulo%2C%20Brasil-155398?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=white"/>
+  <img alt="Itupeva, São Paulo" src="https://img.shields.io/badge/Itupeva%2C%20S%C3%A3o%20Paulo-155398?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=white"/>
 </p>
 
 ### 👨‍💻 Sobre mim
@@ -23,7 +23,7 @@ Sou **Otávio Norberto**, estudante de **Engenharia de Software na UniAnchieta**
   <tr><th align="center" width="170">Linguagens</th><td><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"/> <img alt="Java" src="https://img.shields.io/badge/Java-D45B13?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white"/> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black"/> <img alt="SQL" src="https://img.shields.io/badge/SQL-285584?style=for-the-badge&amp;logo=databricks&amp;logoColor=white"/></td></tr>
   <tr><th align="center" width="170">Web</th><td><img alt="Flask" src="https://img.shields.io/badge/Flask-151D29?style=for-the-badge&amp;logo=flask&amp;logoColor=white"/> <img alt="Jinja" src="https://img.shields.io/badge/Jinja-AD2626?style=for-the-badge&amp;logo=jinja&amp;logoColor=white"/> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white"/> <img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&amp;logo=css&amp;logoColor=white"/></td></tr>
   <tr><th align="center" width="170">Bancos de dados</th><td><img alt="SQLite" src="https://img.shields.io/badge/SQLite-075884?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white"/> <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-AE2332?style=for-the-badge&amp;logo=microsoftsqlserver&amp;logoColor=white"/></td></tr>
-  <tr><th align="center" width="170">Ferramentas</th><td><img alt="Git" src="https://img.shields.io/badge/Git-E54B32?style=for-the-badge&amp;logo=git&amp;logoColor=white"/> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/> <img alt="Figma" src="https://img.shields.io/badge/Figma-7541CF?style=for-the-badge&amp;logo=figma&amp;logoColor=white"/> <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white"/></td></tr>
+  <tr><th align="center" width="170">Ferramentas</th><td><img alt="Git" src="https://img.shields.io/badge/Git-E54B32?style=for-the-badge&amp;logo=git&amp;logoColor=white"/> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/> <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white"/></td></tr>
 </table>
 
 ---
