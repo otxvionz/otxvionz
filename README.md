@@ -1,66 +1,73 @@
-# Otávio Norberto
+<p align="center"><img width="100%" src="https://raw.githubusercontent.com/otxvionz/otxvionz/main/header.svg" alt="Otávio Norberto | Engenharia de Software"/></p>
 
-**Engenharia de Software na UniAnchieta** · Desenvolvimento web e automação
+<p align="center">
+  <a href="https://github.com/otxvionz?tab=repositories"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a>
+  <a href="#projetos"><img alt="Projetos" src="https://img.shields.io/badge/Projetos-2563EB?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a>
+  <a href="#desafio"><img alt="Desafio" src="https://img.shields.io/badge/Desafio-7844BD?style=for-the-badge&amp;logo=python&amp;logoColor=white"/></a>
+  <img alt="São Paulo, Brasil" src="https://img.shields.io/badge/S%C3%A3o%20Paulo%2C%20Brasil-155398?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=white"/>
+</p>
 
-[Projetos](#projetos) &nbsp; / &nbsp; [Tecnologias](#tecnologias) &nbsp; / &nbsp; [English](#english) &nbsp; / &nbsp; [Repositórios ↗](https://github.com/otxvionz?tab=repositories)
+### 👨‍💻 Sobre mim
 
-Desenvolvo sites e aplicações em Python. Gosto de trabalhar tanto na interface que as pessoas usam quanto na forma de organizar os dados por trás dela. Busco um estágio em desenvolvimento de software.
+Sou **Otávio Norberto**, estudante de **Engenharia de Software na UniAnchieta**. Desenvolvo aplicações web e automações em Python.
 
-## Projetos
+- No site da **Associação São Gabriel**, reuni as informações de sete creches em uma busca para as famílias.
+- No **TaskFlow**, trabalhei em equipe para organizar prazos e responsabilidades de projetos acadêmicos.
+- Busco uma oportunidade de **estágio em desenvolvimento de software**.
 
-### [Associação São Gabriel ↗](https://github.com/otxvionz/associacao-sao-gabriel)
+---
 
-`JavaScript` `HTML` `CSS`
+### 🛠️ Tecnologias e ferramentas
 
-Desenvolvi um site responsivo para ajudar famílias a encontrar uma das sete creches da associação. A busca filtra as unidades e cada creche tem uma página com fotos, endereço e contato.
+<table>
+  <tr><th align="center" width="170">Linguagens</th><td><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"/> <img alt="Java" src="https://img.shields.io/badge/Java-D45B13?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white"/> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black"/> <img alt="SQL" src="https://img.shields.io/badge/SQL-285584?style=for-the-badge&amp;logo=databricks&amp;logoColor=white"/></td></tr>
+  <tr><th align="center" width="170">Web</th><td><img alt="Flask" src="https://img.shields.io/badge/Flask-151D29?style=for-the-badge&amp;logo=flask&amp;logoColor=white"/> <img alt="Jinja" src="https://img.shields.io/badge/Jinja-AD2626?style=for-the-badge&amp;logo=jinja&amp;logoColor=white"/> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white"/> <img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&amp;logo=css&amp;logoColor=white"/></td></tr>
+  <tr><th align="center" width="170">Bancos de dados</th><td><img alt="SQLite" src="https://img.shields.io/badge/SQLite-075884?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white"/> <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-AE2332?style=for-the-badge&amp;logo=microsoftsqlserver&amp;logoColor=white"/></td></tr>
+  <tr><th align="center" width="170">Ferramentas</th><td><img alt="Git" src="https://img.shields.io/badge/Git-E54B32?style=for-the-badge&amp;logo=git&amp;logoColor=white"/> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/> <img alt="Figma" src="https://img.shields.io/badge/Figma-7541CF?style=for-the-badge&amp;logo=figma&amp;logoColor=white"/> <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white"/></td></tr>
+</table>
 
-[Explorar a busca](https://github.com/otxvionz/associacao-sao-gabriel/blob/main/app.js) · [Ver a página de unidade](https://github.com/otxvionz/associacao-sao-gabriel/blob/main/unidade.html)
+---
 
-<details>
-<summary><strong>Como atualizar sete páginas em um só lugar?</strong></summary>
+<a name="projetos"></a>
+### 📌 Projetos em destaque
 
-Separei os dados das creches do código que monta as páginas. A lista e a página individual consultam o mesmo arquivo, <a href="https://github.com/otxvionz/associacao-sao-gabriel/blob/main/dados.js"><code>dados.js</code></a>. Quando uma unidade muda de telefone, basta editar um registro.
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<h3>🏫 Associação São Gabriel</h3>
+<p>Site responsivo que ajuda as famílias a localizar e entrar em contato com sete creches.</p>
+<p><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code></p>
+<p><a href="https://github.com/otxvionz/associacao-sao-gabriel"><strong>Ver repositório »</strong></a></p>
+</td>
 
-```mermaid
-flowchart TD
-    A["dados.js"] --> B["Busca de creches"]
-    A --> C["Página da unidade"]
-    B --> D["Lista filtrada"]
-    D -->|Escolher uma creche| C
-    C --> E["Fotos, endereço e telefone"]
-```
+<td width="50%" align="center" valign="top">
+<h3>🎓 TaskFlow</h3>
+<p>Aplicação em equipe para organizar projetos acadêmicos por disciplina, prazo, status e integrantes.</p>
+<p><code>Python</code> · <code>Flask</code> · <code>SQLite</code></p>
+<p><a href="https://github.com/vinizin571/gerenciador-projetos-academicos"><strong>Ver projeto em equipe »</strong></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<h3>💻 Lógica de programação</h3>
+<p>Exercícios de algoritmos para praticar a resolução de problemas em etapas.</p>
+<p><code>Algoritmos</code> · <code>Lógica</code></p>
+<p><a href="https://github.com/otxvionz/Algorithm-and-programming-logic"><strong>Ver exercícios »</strong></a></p>
+</td>
 
-</details>
+<td width="50%" align="center" valign="top">
+<h3>🧩 Desafio interativo</h3>
+<p>Teste uma regra de desconto e veja como uma comparação muda o resultado.</p>
+<p><code>Python</code> · <code>Condicionais</code></p>
+<p><a href="#desafio"><strong>Resolver desafio »</strong></a></p>
+</td>
+</tr>
+</table>
 
-### TaskFlow · Gestão de projetos acadêmicos
+<a name="desafio"></a>
+### 🧩 Desafio de lógica
 
-`Python` `Flask` `Jinja2` `SQLite`
-
-Em equipe, desenvolvemos uma aplicação para organizar trabalhos da faculdade. Os alunos podem cadastrar projetos e acompanhar as tarefas de cada entrega.
-
-<details>
-<summary><strong>Como uma tarefa chega à tela?</strong></summary>
-
-Quando o navegador solicita a página de tarefas, uma rota do Flask consulta o SQLite. O Jinja2 usa os registros para montar a página HTML que o navegador recebe.
-
-```mermaid
-sequenceDiagram
-    participant N as Navegador
-    participant F as Flask
-    participant B as SQLite
-    N->>F: GET /tarefas
-    F->>B: Consultar tarefas
-    B-->>F: Registros
-    F-->>N: Página HTML
-```
-
-</details>
-
-### [Lógica de programação ↗](https://github.com/otxvionz/Algorithm-and-programming-logic)
-
-Reúno aqui exercícios de algoritmos. Uma das minhas formas de testar uma solução é procurar valores que ficam bem no limite de uma regra.
-
-**Mini desafio** · Uma loja dá 10% de desconto em compras acima de R$ 500 e 5% em compras acima de R$ 200. Os descontos não se acumulam. Quanto paga quem compra exatamente R$ 500?
+Uma loja dá 10% de desconto em compras acima de R$ 500 e 5% em compras acima de R$ 200. Os descontos não se acumulam. Quanto paga quem compra exatamente R$ 500?
 
 <details>
 <summary>R$ 450,00</summary>
@@ -92,17 +99,15 @@ Compras de até R$ 200 ficam sem desconto. R$ 500 já passou desse limite.
 
 </details>
 
-## Tecnologias
+---
 
-| Área | Ferramentas que uso |
-| --- | --- |
-| Aplicações e automação | Python, Flask, Jinja2 |
-| Interfaces | HTML, CSS, JavaScript, Figma |
-| Orientação a objetos | Java |
-| Bancos de dados | SQLite, SQL Server |
-| Versionamento | Git, GitHub |
+### 📈 Estatísticas do GitHub
 
-## English
+<p align="center">
+<img width="54%" src="https://github-readme-stats-fast.vercel.app/api?username=otxvionz&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;icon_color=58A6FF&amp;text_color=C9D1D9" alt="Atividade no GitHub"/>
+<img width="42%" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=otxvionz&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9" alt="Linguagens dos repositórios públicos"/>
+</p>
+<p align="center"><img width="65%" src="https://streak-stats.demolab.com/?user=otxvionz&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=58A6FF&amp;fire=FF7B72&amp;currStreakLabel=58A6FF" alt="Sequência de contribuições"/></p>
 
 <details>
 <summary><strong>About me and selected work</strong></summary>
@@ -115,4 +120,4 @@ For **TaskFlow**, my team built a Flask application to organize coursework and t
 
 </details>
 
-[Voltar ao início ↑](#otávio-norberto)
+<p align="center"><sub><a href="https://github.com/otxvionz?tab=repositories">Explorar todos os repositórios de @otxvionz ↗</a></sub></p>
