@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title">
+<title id="title">Otávio Norberto — Engenharia de Software</title>
+<defs>
+<radialGradient id="bg"><stop stop-color="#172b49"/><stop offset="1" stop-color="#0b1120"/></radialGradient>
+<linearGradient id="ink"><stop stop-color="#45d5ff"/><stop offset=".5" stop-color="#849dff"/><stop offset="1" stop-color="#c99aff"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#829bd5" opacity=".19"/></pattern>
+<clipPath id="frame"><rect width="900" height="220" rx="16"/></clipPath>
+<style>
+.flow{animation:run 12s linear infinite}
+@keyframes run{to{stroke-dashoffset:-440}}
+@media(prefers-reduced-motion:reduce){.flow{animation:none}}
+</style>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="900" height="220" fill="url(#bg)"/>
+<rect width="900" height="220" fill="url(#dots)"/>
+<g fill="none" stroke="url(#ink)">
+<path opacity="0.11" d="M-10 54 C115 235 157 70 301 176 S610 235 726 154 S830 24 925 48"/>
+<path opacity="0.14500000000000002" d="M-10 63 C115 238 157 84 301 181 S610 227 726 162 S830 38 925 57"/>
+<path opacity="0.18" d="M-10 72 C115 241 157 98 301 186 S610 219 726 170 S830 52 925 66"/>
+<path opacity="0.21500000000000002" d="M-10 81 C115 244 157 112 301 191 S610 211 726 178 S830 66 925 75"/>
+<path opacity="0.25" d="M-10 90 C115 247 157 126 301 196 S610 203 726 186 S830 80 925 84"/>
+<path opacity="0.28500000000000003" d="M-10 99 C115 250 157 140 301 201 S610 195 726 194 S830 94 925 93"/>
+<path opacity="0.32" d="M-10 108 C115 253 157 154 301 206 S610 187 726 202 S830 108 925 102"/>
+<path opacity="0.35500000000000004" d="M-10 117 C115 256 157 168 301 211 S610 179 726 210 S830 122 925 111"/>
+<path opacity="0.39" d="M-10 126 C115 259 157 182 301 216 S610 171 726 218 S830 136 925 120"/>
+<path opacity="0.42500000000000004" d="M-10 135 C115 262 157 196 301 221 S610 163 726 226 S830 150 925 129"/>
+<path class="flow" stroke-dasharray="12 208" stroke-width="2.4" d="M-10 99 C115 250 157 140 301 201 S610 195 726 194 S830 94 925 93"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<rect x="322" y="31" width="256" height="28" rx="14" fill="#11283f" stroke="#30628b"/>
+<circle cx="343" cy="45" r="4" fill="#57defc"/>
+<text x="460" y="49.5" font-size="12" font-weight="bold" letter-spacing="1.7" fill="#95dfff">ENGENHARIA DE SOFTWARE</text>
+<text x="450" y="123" fill="url(#ink)" font-size="56" font-weight="700" letter-spacing="-1.6">Otávio Norberto</text>
+<text x="450" y="157" fill="#d2def2" font-size="18" letter-spacing=".7">Desenvolvimento Web · Python · Automação</text>
+</g></g></svg>
